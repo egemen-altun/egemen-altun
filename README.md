@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Egemen
 
-<!--
-**egemen-altun/egemen-altun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a high school student in Istanbul (Üsküdar American High School) and I want to study AI engineering at university. I like building small machine learning projects and learning by trying things on real data.
 
-Here are some ideas to get you started:
+## What I've been working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Drone Detection](https://github.com/egemen-altun/drone-detection):** a YOLO model that detects 5 types of drones
+- **Kaggle practice projects** (simple models, each with a README and the code):
+  - [Titanic](https://github.com/egemen-altun/titanic-survival-prediction)
+  - [Digit Recognizer](https://github.com/egemen-altun/digit-recognizer-mnist)
+  - [House Prices](https://github.com/egemen-altun/house-prices-regression)
+  - [Spaceship Titanic](https://github.com/egemen-altun/spaceship-titanic-prediction)
+  - [Disaster Tweets](https://github.com/egemen-altun/disaster-tweets-classification)
+  - [Bike Sharing Demand](https://github.com/egemen-altun/bike-sharing-demand)
+  - [Forest Cover Type](https://github.com/egemen-altun/forest-cover-type)
+
+## Tools
+
+Python, pandas, scikit-learn, Ultralytics YOLO
+
+## Right now
+
+Taking AP Calculus BC, Physics C and Statistics, and working on more ML projects.
