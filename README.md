@@ -4,6 +4,7 @@ I'm a high school student in Istanbul (Üsküdar American High School) and I wan
 
 ## What I've been working on
 
+- **[SMOTE vs threshold moving](https://github.com/egemen-altun/smote-vs-threshold):** a research project on imbalanced data, tested on real credit-card fraud data
 - **[Drone Detection](https://github.com/egemen-altun/drone-detection):** a YOLO model that detects 5 types of drones
 - **Kaggle practice projects** (simple models, each with a README and the code):
   - [Titanic](https://github.com/egemen-altun/titanic-survival-prediction)
